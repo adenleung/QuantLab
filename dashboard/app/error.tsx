@@ -1,0 +1,1 @@
+"use client";export default function ErrorView({error,reset}:{error:Error&{digest?:string};reset:()=>void}){return <div className="content"><div className="warning" role="alert"><h1>Dashboard data unavailable</h1><p>{error.message}</p><button className="control" onClick={reset}>Retry</button></div></div>}

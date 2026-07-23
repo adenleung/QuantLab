@@ -1,0 +1,3 @@
+export const pages=[["overview","Overview"],["portfolio-performance","Portfolio & Performance"],["positions-exposure","Positions & Exposure"],["strategies-attribution","Strategies & Attribution"],["risk-stress","Risk & Stress Tests"],["factors","Factors"],["market-regimes","Market Regimes"],["correlations-pca","Correlations & PCA"],["paper-execution","Paper Execution"],["model-drift","Model Drift"],["data-quality","Data Quality"],["alerts","Alerts"],["audit-logs","Audit Logs"],["research-runs","Research Runs"],["export-centre","Export Centre"],["settings","Settings"]] as const;
+export type PageSlug=typeof pages[number][0];
+export const titles=Object.fromEntries(pages) as Record<PageSlug,string>;

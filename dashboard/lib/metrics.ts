@@ -1,0 +1,11 @@
+import type { Row } from "./types";
+export const numberOrNull=(value:unknown):number|null=>{if(value===null||value===undefined||value==="")return null;const n=Number(value);return Number.isFinite(n)?n:null};
+export const formatMetric=(value:number|null,kind:"number"|"percent"|"currency"="number",precision=2)=>value===null?"Unavailable":kind==="percent"?`${(value*100).toFixed(precision)}%`:kind==="currency"?new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:precision,maximumFractionDigits:precision}).format(value):value.toFixed(precision);
+export const cumulative=(returns:(number|null)[])=>{let equity=1;return returns.map(v=>v===null?null:(equity*=1+v,equity-1))};
+export const normalize=(values:(number|null)[])=>{const first=values.find(v=>v!==null);return values.map(v=>v===null||first===undefined||first===0?null:v/first)};
+export const drawdowns=(nav:(number|null)[])=>{let peak=-Infinity;return nav.map(v=>{if(v===null)return null;peak=Math.max(peak,v);return peak>0?v/peak-1:null})};
+export const filterDates=<T extends Row>(rows:T[],start?:string,end?:string,field="date")=>rows.filter(r=>(!start||r[field]>=start)&&(!end||r[field]<=end));
+export const evidenceGrade=(adjusted:string|number|undefined,robustness?:string)=>Number(adjusted)<.05?"Candidate":robustness==="fragile"?"Unstable":"Rejected";
+export const riskUtilization=(observed:number|null,limit:number|null)=>observed===null||limit===null||limit===0?null:Math.abs(observed)/Math.abs(limit);
+export const deriveQualityStatus=(rows:Row[])=>rows.some(r=>r.severity==="error"||r.severity==="critical")?"Failed":rows.length?"Warning":"Healthy";
+export const safePage=(raw:string|null,total:number,size:number)=>Math.min(Math.max(Number(raw)||1,1),Math.max(Math.ceil(total/size),1));

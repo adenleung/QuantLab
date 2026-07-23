@@ -1,0 +1,87 @@
+{
+  "clock": {
+    "index": 120,
+    "now": "2020-02-29T00:00:00+00:00",
+    "state": "complete"
+  },
+  "configuration": {
+    "daily_loss_pause": 0.05,
+    "drawdown_pause": 0.15,
+    "initial_cash": 100000.0,
+    "latency_seconds": 0,
+    "market_holidays": [],
+    "maximum_position_fraction": 0.25,
+    "maximum_sector_fraction": 0.5,
+    "maximum_turnover": 0.5,
+    "minimum_cash_reserve": 0.05,
+    "order_expiry_seconds": 432000,
+    "session_weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "slippage_bps": 2.0,
+    "spread_bps": 4.0,
+    "stale_after_seconds": 259200,
+    "transaction_cost_bps": 5.0,
+    "volume_participation": 0.1
+  },
+  "export_sha256": {
+    "alerts": "840DFB4A21C1C4D0672B88AE3DA818E83E84D7A1A36E2BCB3D060380E4DA4497",
+    "audit_events": "33667E6B4D2BDAE1F76B65159F84EF9D1482F43133709103EEC19CC15AA06C55",
+    "data_quality_events": "756BCCD45A0908C1664656816C2C2AD63487D15B68C203BF80BD9585CC435B8C",
+    "performance": "4B60B172B009E089984742D9786695713A97E9E7BCBDA3305A1AA6D91C586682",
+    "portfolio_snapshots": "FB0E263B3E99710917FA178D29B2EAB0A732EC378FFF5126162081249145B7EC",
+    "positions": "76A5E348FFE77814F290F3525F65CBDA7D803660F4477B77C902C18DCE907E8C",
+    "risk_approved_targets": "472E80259C0711AD13F75AF2BB94F71862405E87FA52B94B8FF7106B9BD37A2B",
+    "risk_limit_usage": "9958486DBB459447916CEEF3173BA57B5D092E84E4E51DA5C4136D05CD2F9D05",
+    "simulated_fills": "A7FD30DB4A0452B05E7EBAA5BBF6838F81AAA6F4461FAB37D436A3886556BC98",
+    "simulated_orders": "AF9891CBD18FB5FD3F1B52A51DD86D08C685D567B511F0E21680EF3985C71D46",
+    "strategy_intents": "F02D80164E8B007F76B4F5959E0E79A33D3ED5A160C8109B597FCE515B39438E"
+  },
+  "exports": {
+    "alerts": "alerts.csv",
+    "audit_events": "audit_events.csv",
+    "data_quality_events": "data_quality_events.csv",
+    "performance": "performance.csv",
+    "portfolio_snapshots": "portfolio_snapshots.csv",
+    "positions": "positions.csv",
+    "risk_approved_targets": "risk_approved_targets.csv",
+    "risk_limit_usage": "risk_limit_usage.csv",
+    "simulated_fills": "simulated_fills.csv",
+    "simulated_orders": "simulated_orders.csv",
+    "strategy_intents": "strategy_intents.csv"
+  },
+  "interface_states": [
+    "loading",
+    "ready",
+    "running",
+    "paused",
+    "complete",
+    "unavailable_data",
+    "degraded_data_quality",
+    "risk_paused",
+    "stopped"
+  ],
+  "limitations": [
+    "simulation only",
+    "no executable-order transport",
+    "no leverage, margin, shorts, derivatives, or real money"
+  ],
+  "phase": "8",
+  "reconciliation": {
+    "cash": 98997.20271558264,
+    "costs": 0.5011480681745923,
+    "nav": 100138.63769445858,
+    "position_value": 1141.4349788759453,
+    "realized_pnl": 0.0,
+    "unrealized_pnl": 138.63769445858608
+  },
+  "run_classification": "PRIMARY COST-INCLUSIVE SIMULATION",
+  "run_id": "phase8-seed-7",
+  "schema_version": 1,
+  "simulation_only": true,
+  "sqlite_backend": "stdlib-sqlite3"
+}

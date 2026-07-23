@@ -1,0 +1,66 @@
+{
+  "clock": {
+    "index": 120,
+    "now": "2020-02-29T00:00:00+00:00",
+    "state": "complete"
+  },
+  "configuration": {
+    "daily_loss_pause": 0.05,
+    "drawdown_pause": 0.15,
+    "initial_cash": 100000.0,
+    "latency_seconds": 0,
+    "maximum_position_fraction": 0.25,
+    "maximum_sector_fraction": 0.5,
+    "maximum_turnover": 0.5,
+    "minimum_cash_reserve": 0.05,
+    "order_expiry_seconds": 432000,
+    "slippage_bps": 2.0,
+    "spread_bps": 4.0,
+    "stale_after_seconds": 259200,
+    "transaction_cost_bps": 5.0,
+    "volume_participation": 0.1
+  },
+  "export_sha256": {
+    "alerts": "840DFB4A21C1C4D0672B88AE3DA818E83E84D7A1A36E2BCB3D060380E4DA4497",
+    "audit_events": "783CF351E6228854E3CF61C4FCC940111352D1E8A60CDAD0475EF73AFA3EAC58",
+    "data_quality_events": "756BCCD45A0908C1664656816C2C2AD63487D15B68C203BF80BD9585CC435B8C",
+    "performance": "9EC44D17FCF87F705467B0F8D44F8E0A34F653801568AFDB75F54F6585019F84",
+    "portfolio_snapshots": "F76EE540FE1F9A9E3CE46F0BFF13300D377C153BBF95071AA5DAC6A133C3D465",
+    "positions": "1194C6E8D7BD63E5DC2E141F3E189DC050431BC079A86ECA20D2F5BCB4F4EF5F",
+    "risk_limit_usage": "3F2E0B01014DDF9583253ED94025C11526FF1BB0C65D8C1BDC788BED8DE87C19",
+    "simulated_fills": "A7FD30DB4A0452B05E7EBAA5BBF6838F81AAA6F4461FAB37D436A3886556BC98",
+    "simulated_orders": "AF9891CBD18FB5FD3F1B52A51DD86D08C685D567B511F0E21680EF3985C71D46",
+    "strategy_intents": "F02D80164E8B007F76B4F5959E0E79A33D3ED5A160C8109B597FCE515B39438E"
+  },
+  "exports": {
+    "alerts": "alerts.csv",
+    "audit_events": "audit_events.csv",
+    "data_quality_events": "data_quality_events.csv",
+    "performance": "performance.csv",
+    "portfolio_snapshots": "portfolio_snapshots.csv",
+    "positions": "positions.csv",
+    "risk_limit_usage": "risk_limit_usage.csv",
+    "simulated_fills": "simulated_fills.csv",
+    "simulated_orders": "simulated_orders.csv",
+    "strategy_intents": "strategy_intents.csv"
+  },
+  "limitations": [
+    "simulation only",
+    "no executable-order transport",
+    "no leverage, margin, shorts, derivatives, or real money"
+  ],
+  "phase": "8",
+  "reconciliation": {
+    "cash": 98997.20271558264,
+    "costs": 0.5011480681745923,
+    "nav": 100150.63179663171,
+    "position_value": 1153.429081049083,
+    "realized_pnl": 0.0,
+    "unrealized_pnl": 150.63179663172377
+  },
+  "run_classification": "PRIMARY COST-INCLUSIVE SIMULATION",
+  "run_id": "phase8-seed-7",
+  "schema_version": 1,
+  "simulation_only": true,
+  "sqlite_backend": "apsw"
+}
